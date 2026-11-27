@@ -468,12 +468,22 @@ a {
     cursor: pointer;
     font-weight: bold;
     color: rgb(40, 40, 40);
-    border: 2px solid rgb(0, 0, 0);
+    border: 1px solid rgba(0, 0, 0, 0.383);
     border-radius: 10px;
     box-sizing: border-box;
     margin: 0.5%;
     line-height: 1.1;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+/* Smooth lifting effect on hover. */
+.index-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.09);
 }
 
 a {
