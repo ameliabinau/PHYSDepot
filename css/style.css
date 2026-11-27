@@ -252,7 +252,6 @@ Contains:
 }
 
 
-
 body {
     margin: 0;
     padding: 0;
@@ -445,6 +444,36 @@ a {
 .button2:hover {
     background-color: rgba(202, 132, 207);
     color: white;
+}
+
+.index-grid {
+    gap: 8px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.index-button {
+    box-sizing: border-box;
+    border: 2px solid rgb(0, 0, 0);
+    justify-content: center;
+    border: none;
+    color: rgba(36, 10, 89, 1);
+    padding: 8px 0;
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    font-size: 16px;
+    align-items: center;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    font-weight: bold;
+    color: rgb(40, 40, 40);
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 0.5%;
+    line-height: 1.1;
+
 }
 
 a {
