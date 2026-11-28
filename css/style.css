@@ -462,11 +462,11 @@ a {
     text-align: center;
     text-decoration: none;
     display: flex;
-    font-size: 16px;
+    font-size: 14px;
     align-items: center;
     transition-duration: 0.4s;
     cursor: pointer;
-    font-weight: bold;
+    font-weight: bold; 
     color: rgb(40, 40, 40);
     border: 1px solid rgba(0, 0, 0, 0.383);
     border-radius: 10px;
