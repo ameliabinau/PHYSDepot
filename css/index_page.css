@@ -12,10 +12,10 @@ Revision History:
 Notes:
 */
 
-/* --- News Carousel --- */
+/* --- Affiliation Carousel --- */
 
 /* The outer container clips anything that extends past the screen edges. */
-.news-slider {
+.logo-slider {
     overflow: hidden;
     padding: 20px 0;
     background: white;
@@ -23,38 +23,9 @@ Notes:
     width: 100%;
 }
 
-/* WIP: News cards, updates from most recent library additions, manually updated for now. */
-
-/* .news-card {
-    box-sizing: border-box;
-    border: 2px solid rgb(0, 0, 0);
-    justify-content: center;
-    border: none;
-    color: rgba(36, 10, 89, 1);
-    padding: 8px 0;
-    text-align: center;
-    text-decoration: none;
-    display: flex;
-    font-size: 14px;
-    align-items: center;
-    transition-duration: 0.4s;
-    cursor: pointer;
-    font-weight: bold; 
-    color: rgb(40, 40, 40);
-    border: 1px solid rgba(0, 0, 0, 0.383);
-    border-radius: 10px;
-    box-sizing: border-box;
-    margin: 0.5%;
-    line-height: 1.1;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-    cursor: pointer;
-
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-} */
-
 /* Adds a nice fade-out effect on the left and right edges. */
-.news-slider::before,
-.news-slider::after {
+.logo-slider::before,
+.logo-slider::after {
     content: "";
     height: 100%;
     position: absolute;
@@ -62,18 +33,18 @@ Notes:
     z-index: 2;
     pointer-events: none;
 }
-.news-slider::before {
+.logo-slider::before {
     left: 0;
     top: 0;
     background: linear-gradient(to right, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%);
 }
-.news-slider::after {
+.logo-slider::after {
     right: 0;
     top: 0;
     background: linear-gradient(to left, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%);
 }
 
-.news-track-container {
+.logo-track-container {
     display: flex;
     width: max-content;
     animation: scrollLogos 25s linear infinite;
@@ -81,13 +52,13 @@ Notes:
 }
 
 /* The track holding both blocks of logos arranged in a row. */
-.news-slide-track {
+.logo-slide-track {
     display: flex;
     align-items: center;
 }
 
 /* Keeps the images consistently sized and spaced. */
-.news-slide-track img {
+.logo-slide-track img {
     height: 60px;
     margin: 0 10px; /* Spacing can be adjusted between logos if needed. */
     object-fit: contain;
@@ -97,7 +68,7 @@ Notes:
 }
 
 /* The magic animation: slides the track left by exactly half its full width. */
-@keyframes scrollNews {
+@keyframes scrollLogos {
     0% {
         transform: translateX(0);
     }
@@ -106,8 +77,8 @@ Notes:
     }
 }
 
-/* Pause the scrolling when someone hovers over a news card. */
-.news-slider:hover .news-track-container {
+/* Pause the scrolling when someone hovers over a logo. */
+.logo-slider:hover .logo-track-container {
     animation-play-state: paused;
 }
 
