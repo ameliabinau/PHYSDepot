@@ -23,9 +23,9 @@ Notes:
     width: 100%;
 }
 
-/* News cards, updates from most recent library additions, manually updated for now. */
+/* WIP: News cards, updates from most recent library additions, manually updated for now. */
 
-.news-card {
+/* .news-card {
     box-sizing: border-box;
     border: 2px solid rgb(0, 0, 0);
     justify-content: center;
@@ -50,7 +50,7 @@ Notes:
     cursor: pointer;
 
     transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
+} */
 
 /* Adds a nice fade-out effect on the left and right edges. */
 .news-slider::before,
