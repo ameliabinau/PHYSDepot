@@ -59,7 +59,7 @@ Notes:
 
 /* Keeps the images consistently sized and spaced. */
 .logo-slide-track img {
-    height: 60px;
+    height: 120px;
     margin: 0 10px; /* Spacing can be adjusted between logos if needed. */
     object-fit: contain;
     pointer-events: none;
