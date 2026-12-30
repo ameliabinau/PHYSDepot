@@ -15,38 +15,38 @@ position:relative;
 }
 
 .button_astro{
-   position: relative;
-    top: 0%;  
+   position: absolute;
+    top: 12%;
     margin: auto;
-    left: 12%;
+    left: 10%;
     z-index: 1000;
-    font-size: 20;
+    font-size: large;
 }
 
 .button_bio{
    position: absolute;
-    top: 51%;
+    top: 34%;
     margin: auto;
-    right: 70%;
+    left: 10%;
     z-index: 1000;
-    font-size: 20;
+    font-size: large;
 }
 
 .button_amo{
    position: absolute;
-    top: 61%;
+    top: 55%;
     margin: auto;
-    right: 70%;
+    left: 9%;
     z-index: 1000;
-    font-size: 27;
+    font-size: large;
 }
 
 .button_exp{
    position: absolute;
-    top: 70%;
+    top: 74%;
     margin: auto;
-    right: 70%;
+    left: 9%;
     z-index: 1000;
-    font-size: 20;
+    font-size: large;
 
 }
