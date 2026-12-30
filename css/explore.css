@@ -50,3 +50,53 @@ position:relative;
     font-size: large;
 
 }
+
+.button_geo{
+   position: absolute;
+    top: 76%;
+    margin: auto;
+    left: 41%;
+    z-index: 1000;
+    font-size: large;
+
+}
+
+.button_math{
+   position: absolute;
+    top: 76%;
+    margin: auto;
+    left: 71%;
+    z-index: 1000;
+    font-size: large;
+
+}
+
+.button_part{
+   position: absolute;
+    top: 57%;
+    margin: auto;
+    left: 71%;
+    z-index: 1000;
+    font-size: large;
+
+}
+
+.button_edu{
+   position: absolute;
+    top: 36%;
+    margin: auto;
+    left: 71%;
+    z-index: 1000;
+    font-size: large;
+
+}
+
+.button_qis{
+   position: absolute;
+    top: 16%;
+    margin: auto;
+    left: 71%;
+    z-index: 1000;
+    font-size: large;
+
+}
