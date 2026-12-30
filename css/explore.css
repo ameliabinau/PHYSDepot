@@ -1,0 +1,22 @@
+/*
+ * File: subfields.css
+ * 
+ * CSS page for the subfields, specifically designed for core skills.
+ * 
+ * Programmer: Neil Ghugare
+ * 
+ * Revision History:
+ * 09/08/2026 - Created initial version.
+ * 
+ * Notes:
+ */
+.explore_footer{
+position:relative;
+}
+
+#buttonRight{
+   position: absolute;
+    bottom: 10%;
+    margin: auto;
+    right: 2%;
+}
