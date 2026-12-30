@@ -47,7 +47,7 @@ Notes:
 .logo-track-container {
     display: flex;
     width: max-content;
-    animation: scrollLogos 25s linear infinite;
+    animation: scrollLogos 50s linear infinite;
     will-change: transform;
 }
 
