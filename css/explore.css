@@ -10,15 +10,15 @@
  * 
  * Notes:
  */
-.explore_footer{
+.explore_nav{
 position:relative;
 }
 
 .button_astro{
-   position: absolute;
-    top: 41%;
+   position: relative;
+    top: 0%;  
     margin: auto;
-    right: 70%;
+    left: 12%;
     z-index: 1000;
     font-size: 20;
 }
