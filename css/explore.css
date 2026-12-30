@@ -14,9 +14,10 @@
 position:relative;
 }
 
-#buttonRight{
+.button_astro{
    position: absolute;
-    bottom: 10%;
+    top: 38%;
     margin: auto;
-    right: 2%;
+    right: 68%;
+    z-index: 1000;
 }
