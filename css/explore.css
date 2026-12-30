@@ -16,18 +16,18 @@ position:relative;
 
 .button_astro{
    position: absolute;
-    top: 12%;
+    top: 14%;
     margin: auto;
-    left: 10%;
+    left: 12%;
     z-index: 1000;
     font-size: large;
 }
 
 .button_bio{
    position: absolute;
-    top: 34%;
+    top: 35%;
     margin: auto;
-    left: 10%;
+    left: 12%;
     z-index: 1000;
     font-size: large;
 }
@@ -36,16 +36,16 @@ position:relative;
    position: absolute;
     top: 55%;
     margin: auto;
-    left: 9%;
+    left: 12%;
     z-index: 1000;
     font-size: large;
 }
 
 .button_exp{
    position: absolute;
-    top: 74%;
+    top: 75%;
     margin: auto;
-    left: 9%;
+    left: 12%;
     z-index: 1000;
     font-size: large;
 
