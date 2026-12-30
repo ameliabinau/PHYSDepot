@@ -21,3 +21,27 @@ position:relative;
     right: 68%;
     z-index: 1000;
 }
+
+.button_bio{
+   position: absolute;
+    top: 51%;
+    margin: auto;
+    right: 68%;
+    z-index: 1000;
+}
+
+.button_amo{
+   position: absolute;
+    top: 59%;
+    margin: auto;
+    right: 68%;
+    z-index: 1000;
+}
+
+.button_exp{
+   position: absolute;
+    top: 71%;
+    margin: auto;
+    right: 68%;
+    z-index: 1000;
+}
