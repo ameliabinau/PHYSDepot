@@ -55,12 +55,15 @@ Notes:
 .logo-slide-track {
     display: flex;
     align-items: center;
+    flex-shrink: 0;  /* Prevent flex shrinking. */
 }
 
 /* Keeps the images consistently sized and spaced. */
 .logo-slide-track img {
     height: 130px;
-    margin: 0 10px; /* Spacing can be adjusted between logos if needed. */
+    width: auto;
+    flex-shrink: 0;
+    margin: 0 10px;  /* Spacing can be adjusted between logos if needed. */
     object-fit: contain;
     pointer-events: none;
     user-select: none;
@@ -70,10 +73,10 @@ Notes:
 /* The magic animation: slides the track left by exactly half its full width. */
 @keyframes scrollLogos {
     0% {
-        transform: translateX(0);
+        transform: translate3d(0, 0 ,0);
     }
     100% {
-        transform: translateX(-50%);
+        transform: translate3d(-50%, 0, 0);
     }
 }
 
@@ -191,6 +194,11 @@ h2.section-title strong {
         margin-bottom: 2rem;
         font-weight: 500;
         text-align: left;
+    }
+
+    .logo-slider::before,
+    .logo-slider::after {
+        width: 40px;
     }
 }
 
